@@ -34,6 +34,18 @@ menuentry 'seL4' --class fedora --class gnu-linux --class gnu --class os {
 }
 ```
 
+## Repo initializations
 
+### Camkes-vm
+```
+repo init -u https://github.com/GaloisInc/camkes-vm-manifest -m devel.xml -b devel
+repo sync
+```
+
+### Camkes
+```
+repo init -u https://github.com/GaloisInc/camkes-manifest -m default.xml -b devel
+repo sync
+```
 
 
