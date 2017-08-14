@@ -44,7 +44,8 @@ repo init -u https://github.com/GaloisInc/camkes-manifest -m devel-no-ssh.xml -b
 
 
 ## Running
-1. run a script to setup a network bridge with a host:
+* To be able to create a bridge: `sudo apt install bridge-utils` 
+*. run a script to setup a network bridge with a host:
 ```
 sudo brctl addbr br0
 sudo ip addr add 192.168.179.1/24 broadcast 192.168.179.255 dev br0
