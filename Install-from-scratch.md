@@ -71,5 +71,5 @@ qemu-system-i386 -m 1024 -cpu Nehalem,+vmx -serial /dev/stdout -vga std -netdev 
 ## Troubleshooting
 
 1. if stack reports a problem with packages, and `stack clean` doesn't help, try to clean its cache `rm ~/.stack/indices/Hackage*`
-2. No `x86_64-rumprun-netbsd-gcc`? You have to tell `cargo` where to look for those. They are compiled during the sel4 build process, but `cargo` doesn't know that. The easiest way is to add `export PATH="$PATH:/path_to_your_camkes_dir/build2/x86_64/rumprun/bin' to yout `.bashrc` file and then do `source ~/.bashrc`
+2. No `x86_64-rumprun-netbsd-gcc`? You have to tell `cargo` where to look for those. They are compiled during the sel4 build process, but `cargo` doesn't know that. The easiest way is to add `export PATH="$PATH:/path_to_your_camkes_dir/build2/x86_64/rumprun/bin` to yout `.bashrc` file and then do `source ~/.bashrc`
 
